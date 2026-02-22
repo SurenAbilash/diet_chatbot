@@ -1,0 +1,4 @@
+.env
+myEnv
+__pycache__
+*/**DS_Store
